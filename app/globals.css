@@ -4,15 +4,17 @@
 :root {
   --background: #ffffff;
   --foreground: #1a1a1a;
-  --primary: #ff4444;
+  --primary: #2d6a1e;
   --primary-foreground: #ffffff;
+  --accent: #f59e0b;
+  --accent-foreground: #ffffff;
   --secondary: #f5f5f4;
   --secondary-foreground: #1a1a1a;
   --muted: #f5f5f4;
   --muted-foreground: #4a4a4a;
   --border: #e7e5e4;
   --input: #e7e5e4;
-  --ring: #ff4444;
+  --ring: #2d6a1e;
   --radius: 0.625rem;
 }
 
